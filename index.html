@@ -94,12 +94,79 @@
 
         <!-- 2. MAKLUMAT PELAYANAN -->
         <section id="maklumat" class="content-card">
-            <h3 class="border-bottom pb-2 text-primary"><i class="fa-solid fa-scroll me-2"></i>Maklumat Pelayanan</h3>
-            <!-- [TEMPAT ISI KONTEN MAKLUMAT PELAYANAN] -->
-            <div class="placeholder-box">
-                <i class="fa-solid fa-info-circle me-1"></i> <strong>Petunjuk Pengisian:</strong> Masukkan teks maklumat pelayanan resmi SMA Negeri 4 Barru atau gambar banner maklumat di sini.
+            <h3 class="border-bottom pb-3 mb-4 text-primary fw-bold">
+                <i class="fa-solid fa-scroll me-2"></i>Maklumat Pelayanan
+            </h3>
+            
+            <div class="row align-items-center g-4">
+                <!-- Tampilan Gambar Poster Maklumat -->
+                <div class="col-lg-5 text-center">
+                    <div class="card border-0 shadow-sm overflow-hidden p-2 bg-light">
+                        <a href="#" data-bs-toggle="modal" data-bs-target="#modalMaklumat">
+                            <img src="maklumat-pelayanan.jpg" 
+                                 alt="Maklumat Pelayanan SMAN 4 Barru" 
+                                 class="img-fluid rounded shadow-sm hover-zoom" 
+                                 style="max-height: 480px; object-fit: contain;">
+                        </a>
+                        <div class="card-footer bg-transparent border-0 pt-2">
+                            <button type="button" class="btn btn-sm btn-outline-primary" data-bs-toggle="modal" data-bs-target="#modalMaklumat">
+                                <i class="fa-solid fa-magnifying-glass-plus me-1"></i> Perbesar Gambar
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Teks Resmi Maklumat Pelayanan -->
+                <div class="col-lg-7">
+                    <div class="p-4 border rounded-3 bg-light h-100">
+                        <h4 class="fw-bold text-dark text-center text-lg-start mb-3">
+                            MAKLUMAT PELAYANAN <br><span class="text-primary">SMAN 4 BARRU</span>
+                        </h4>
+                        
+                        <p class="fst-italic text-secondary text-justify mb-4">
+                            "Dengan ini kami seluruh jajaran SMAN 4 Barru menyatakan sanggup menyelenggarakan pelayanan sesuai dengan standar pelayanan yang telah ditetapkan dan apabila tidak menepati janji ini, kami siap menerima sanksi sesuai dengan peraturan perundang-undangan yang berlaku."
+                        </p>
+
+                        <h6 class="fw-bold text-dark mb-3"><i class="fa-solid fa-circle-check text-success me-2"></i>KAMI BERKOMITMEN UNTUK:</h6>
+                        
+                        <ul class="list-group list-group-flush rounded-3 border">
+                            <li class="list-group-item bg-white py-2">
+                                <strong>1.</strong> Memberikan pelayanan yang cepat, tepat, dan transparan.
+                            </li>
+                            <li class="list-group-item bg-white py-2">
+                                <strong>2.</strong> Memberikan pelayanan yang ramah, sopan, dan tanpa pungli.
+                            </li>
+                            <li class="list-group-item bg-white py-2">
+                                <strong>3.</strong> Memberikan informasi yang jelas, akurat, dan mudah diakses.
+                            </li>
+                            <li class="list-group-item bg-white py-2">
+                                <strong>4.</strong> Terus melakukan perbaikan dan peningkatan kualitas pelayanan.
+                            </li>
+                        </ul>
+
+                        <div class="mt-4 pt-2 border-top text-end">
+                            <small class="text-muted d-block">Kepala SMAN 4 Barru</small>
+                            <strong class="text-dark">Hasby, S.Pd., M.Pd.</strong>
+                        </div>
+                    </div>
+                </div>
             </div>
         </section>
+
+        <!-- Modal Popup Gambar Ukuran Penuh -->
+        <div class="modal fade" id="modalMaklumat" tabindex="-1" aria-labelledby="modalMaklumatLabel" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered modal-lg">
+                <div class="modal-content">
+                    <div class="modal-header border-0 pb-0">
+                        <h5 class="modal-title fw-bold" id="modalMaklumatLabel">Maklumat Pelayanan SMAN 4 Barru</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body text-center p-3">
+                        <img src="maklumat-pelayanan.jpg" alt="Maklumat Pelayanan SMAN 4 Barru" class="img-fluid rounded">
+                    </div>
+                </div>
+            </div>
+        </div>
 
         <!-- 3. JAM PELAYANAN -->
         <section id="jam-pelayanan" class="content-card">
