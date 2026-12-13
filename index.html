@@ -276,10 +276,67 @@
 
         <!-- 3. JAM PELAYANAN -->
         <section id="jam-pelayanan" class="content-card">
-            <h3 class="border-bottom pb-2 text-primary"><i class="fa-solid fa-clock me-2"></i>Jam Pelayanan</h3>
-            <!-- [TEMPAT ISI KONTEN JAM PELAYANAN] -->
-            <div class="placeholder-box">
-                <i class="fa-solid fa-info-circle me-1"></i> <strong>Petunjuk Pengisian:</strong> Tuliskan tabel atau daftar jadwal operasional pelayanan (contoh: Senin – Jumat: 07.30 - 15.30 WITA).
+            <h3 class="border-bottom pb-3 mb-4 text-primary fw-bold">
+                <i class="fa-solid fa-clock me-2"></i>Jam Pelayanan
+            </h3>
+            <p class="text-muted mb-4">
+                Pelayanan publik dan administrasi di SMA Negeri 4 Barru dilaksanakan setiap hari kerja dengan jadwal operasional sebagai berikut:
+            </p>
+
+            <div class="row g-4 align-items-stretch">
+                <!-- Tabel Jadwal Operasional -->
+                <div class="col-lg-7">
+                    <div class="table-responsive rounded-3 border shadow-sm">
+                        <table class="table table-hover mb-0 align-middle">
+                            <thead class="table-primary">
+                                <tr>
+                                    <th class="py-3 ps-3">Hari</th>
+                                    <th class="py-3">Jam Operasional</th>
+                                    <th class="py-3 pe-3 text-center">Status</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td class="ps-3 fw-semibold">Senin – Jumat</td>
+                                    <td>07.30 – 16.00 WITA</td>
+                                    <td class="pe-3 text-center"><span class="badge bg-success">Buka</span></td>
+                                </tr>
+                                <tr>
+                                    <td class="ps-3 fw-semibold text-muted">Sabtu & Minggu</td>
+                                    <td class="text-muted">-</td>
+                                    <td class="pe-3 text-center"><span class="badge bg-danger">Tutup</span></td>
+                                </tr>
+                                <tr>
+                                    <td class="ps-3 fw-semibold text-muted">Hari Libur Nasional / Cuti Bersama</td>
+                                    <td class="text-muted">-</td>
+                                    <td class="pe-3 text-center"><span class="badge bg-danger">Tutup</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Kotak Sorotan Informasi Waktu -->
+                <div class="col-lg-5">
+                    <div class="p-4 border rounded-3 bg-light h-100 d-flex flex-column justify-content-center">
+                        <div class="d-flex align-items-center mb-3">
+                            <div class="bg-primary text-white rounded-circle p-3 me-3">
+                                <i class="fa-regular fa-calendar-check fa-lg"></i>
+                            </div>
+                            <div>
+                                <small class="text-muted d-block">Hari Kerja Efektif</small>
+                                <h5 class="fw-bold mb-0 text-dark">Senin – Jumat</h5>
+                            </div>
+                        </div>
+                        <div class="border-top pt-3 mt-1">
+                            <small class="text-muted d-block">Waktu Pelayanan Publik</small>
+                            <h4 class="fw-bold text-primary mb-2">07.30 – 16.00 WITA</h4>
+                            <p class="small text-secondary mb-0">
+                                <i class="fa-solid fa-circle-info me-1 text-primary"></i> Pemohon diharapkan datang sebelum pukul 15.30 WITA agar proses administrasi dapat diselesaikan pada hari yang sama.
+                            </p>
+                        </div>
+                    </div>
+                </div>
             </div>
         </section>
 
